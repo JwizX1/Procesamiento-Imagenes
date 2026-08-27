@@ -1,0 +1,5 @@
+pwd = imprimir el directorio de trabajo
+ls = lista de todo el contenido de la carpeta donde estamos ubicados
+cd (CARPETA) = ir a otro directorio o carpeta
+cd .. = Devolverse al directorio o carpeta anterior
+
