@@ -195,6 +195,8 @@ btn_right.clicked.connect(workimage.apply_right_turn)
 btn_sharp.clicked.connect(workimage.apply_sharpness)
 btn_flip.clicked.connect(workimage.apply_flip)
 
+# PRUEBAAAAAA
+
 
 win.show()  
 app.exec_()
